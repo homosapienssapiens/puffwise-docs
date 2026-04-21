@@ -27,10 +27,7 @@ TestFlight es una app oficial de Apple que permite probar apps antes de que este
 
 ## Paso 2: Abrir el enlace de invitacion
 
-Te compartiremos un **enlace** para unirte a la prueba de PuffWise. El enlace se ve asi:
-`testflight.apple.com/join/...`
-
-1. Abre el **enlace** que te compartimos (por WhatsApp, mensaje, email, etc.)
+1. Abre el siguiente enlace: https://testflight.apple.com/join/T2ASgD2Q
 2. Se abrira una pagina que dice **"Join the PuffWise Beta"** o similar
 3. Toca el boton **"Start Testing"** o **"Accept"**
 4. Se abrira automaticamente la app **TestFlight** que acabas de instalar
